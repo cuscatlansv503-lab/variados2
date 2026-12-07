@@ -202,4 +202,10 @@
     "file": "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8",
     "image": "http://xtrematv.com/wp-content/uploads/2025/11/18.jpg"
   },
+  {
+    "id": "35",
+    "title": "MULTIVISION",
+    "file": "http://190.122.104.210:5080/frombroadcaster/streams/XqCr6383hCzjoNY45397620613847089.m3u8",
+    "image": "http://xtrematv.com/wp-content/uploads/2025/11/24.jpg"
+  }
 ]
