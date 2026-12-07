@@ -189,5 +189,11 @@
     "title": "Cartonito",
     "file": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/70.m3u8",
     "image": "https://files.catbox.moe/ilxsdb.png"
-   }
+   },
+  {
+    "id": "33",
+    "title": "TELECINCO",
+    "file": "https://stmvideo1.livecastv.com/tele5trelew/tele5trelew/playlist.m3u8",
+    "image": "http://xtrematv.com/wp-content/uploads/2025/11/8.jpg"
+  }
 ]
