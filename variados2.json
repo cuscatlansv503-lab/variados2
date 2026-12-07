@@ -195,5 +195,11 @@
     "title": "TELECINCO",
     "file": "https://stmvideo1.livecastv.com/tele5trelew/tele5trelew/playlist.m3u8",
     "image": "http://xtrematv.com/wp-content/uploads/2025/11/8.jpg"
-  }
+  },
+  {
+    "id": "34",
+    "title": "NEO TV",
+    "file": "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8",
+    "image": "http://xtrematv.com/wp-content/uploads/2025/11/18.jpg"
+  },
 ]
