@@ -207,5 +207,11 @@
     "title": "MULTIVISION",
     "file": "http://190.122.104.210:5080/frombroadcaster/streams/XqCr6383hCzjoNY45397620613847089.m3u8",
     "image": "http://xtrematv.com/wp-content/uploads/2025/11/24.jpg"
+  },
+  {
+    "id": "36",
+    "title": "EL TRECE",
+    "file": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60C2DVYl8ZejiseIrWslpFWarB0ZwnPkOBqWaVjiMug&s=10"
   }
 ]
