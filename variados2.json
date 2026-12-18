@@ -213,5 +213,11 @@
     "title": "CLAN ",
     "file": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
     "image": "https://play-lh.googleusercontent.com/N9dNJlaggXXxywirkAj0CvbdlDYrIczJ4uN9mHFSJNxh0DCRJVrcMer0BdgFo608hOy3VR5qnZi7asD3EIXu"
+  },
+  {
+    "id": "37",
+    "title": "TVE",
+    "file": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGPz2awL2_C0MzvgmVzXPUf3YxyVJvd0Jd4P0J0wR7qxfo9ZJLRlR3974&s=10"
   }
 ]
